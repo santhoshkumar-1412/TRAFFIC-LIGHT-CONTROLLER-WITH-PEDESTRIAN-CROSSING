@@ -2,13 +2,14 @@
 
 ### RTL Design | Finite State Machine | Timer-Based Control | Functional Verification
 
-![Verilog](https://img.shields.io/badge/Language-Verilog-blue)
-![FSM](https://img.shields.io/badge/Architecture-6--State%20FSM-green)
-![VCS](https://img.shields.io/badge/Simulation-Synopsys%20VCS-orange)
-![Verdi](https://img.shields.io/badge/Debugging-Synopsys%20Verdi-purple)
-![Verification](https://img.shields.io/badge/Verification-Functional%20Testing-success)
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Verilog-blue?style=for-the-badge&logo=verilog" />
+  <img src="https://img.shields.io/badge/Architecture-6--State%20FSM-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Simulation-Synopsys%20VCS-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Debugging-Synopsys%20Verdi-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Verification-Functional%20Testing-success?style=for-the-badge" />
+</p>
 
----
 
 ## 1. Project Overview
 
@@ -497,8 +498,8 @@ Potential improvements to the current design include:
 
 RTL Design | Digital Electronics | VLSI Engineering
 
-- GitHub: [Your GitHub Profile](https://github.com/your-username)
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/your-profile)
+- GitHub: [@santhoshkumar-1412](https://github.com/santhoshkumar-1412) 
+- LinkedIn: [@santhosh-kumar-n-a](https://linkedin.com/in/santhosh-kumar-n-a-26b72532b)
 
 ## 17. License
 
